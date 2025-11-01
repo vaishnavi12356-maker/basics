@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO LIST</title>
+</head>
+<body>
+    
+        <!-- <input type="text" name="task" id="task" placeholder="Enter a task">
+        <button type="submit" id="submit">Submit</button>
+        <ul id="taskList"></ul>
+    
+    <script>
+        const input = document.getElementById("task");
+        const submit = document.getElementById("submit");
+        const list1 = document.getElementById("taskList");
+        submit.addEventListener("click",()=>{
+        const list = input.value;
+        if(list==="") return;
+        const li = document.createElement("li");
+        li.innerText = list;
+
+        const removeBttn = document.createElement("button");
+        removeBttn.innerText = "Remove";
+        removeBttn.style.marginLeft= "10px";
+        removeBttn.addEventListener("click",()=>{
+            li.remove();
+        });
+        li.appendChild(removeBttn);
+        list1.append(li);
+        input.value="";
+       })
+    </script> -->
+
+
+
+    <input type="text" id="task" placeholder="Enter your task">
+    <button id="submit">Submit</button>
+    <ul id="List"></ul>
+    <script>
+        const input = document.getElementById("task");
+        const submit =document.getElementById("submit");
+        const list = document.getElementById("List");
+
+        submit.addEventListener("click",function(e){
+            e.preventDefault();
+            const output = input.value;
+            if(output==="")return;
+            const li = document.createElement("li");
+            li.innerText = output;
+            const removeButton = document.createElement("button");
+            removeButton.innerText="Remove";
+            removeButton.style.marginLeft = "10px";
+            removeButton.addEventListener("click",()=>{
+                li.remove();
+                
+            }); li.appendChild(removeButton);
+                list.append(li);
+                input.value="";
+        });
+    </script>
+</body>
+</html>

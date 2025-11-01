@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            background-color: beige;
+            display: flex;
+            flex-direction: row; /*immediate child to left*/
+             width: 400px;
+        }
+        #boxleft{
+           
+            background-color: aquamarine;
+             border: 2px solid black;
+             width: 47%;
+             margin: 3px;
+             padding: 2px;
+             display: flex;
+             flex-direction: column;
+
+        }   
+        #boxright{
+            background-color: yellow;
+            border: 2px solid black;
+             width: 47%;
+             margin: 3px;
+             padding: 2px;
+
+        }
+        p{
+             border: 2px solid black;
+            
+        }
+        @media (max-width:640px) {
+            .container{
+                
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="boxleft">
+            <p>Text 1</p>
+            <p>Text 2</p>
+        </div>
+        
+        <div id="boxright"><img src="rock_happy.png" alt="" width=150px height=100px ></div>
+    </div>
+</body>
+</html>

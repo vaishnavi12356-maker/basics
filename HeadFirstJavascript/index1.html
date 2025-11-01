@@ -1,0 +1,96 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+    <button id="myButton">Click me</button>
+    <div>
+        <p >This is a paragraph</p>
+    </div>
+     <script>
+        // const btn = document.querySelector("#myButton");
+        // btn.addEventListener("click",function () {
+        //     alert("Button was clicked!");
+        // });
+//         const para = document.querySelector("div");
+//         para.addEventListener("mouseover",()=>{console.log("Mouse is on me");
+//         })
+//         document.addEventListener("keydown", (e) => {
+//   console.log("Key pressed:", e.key);
+// });
+
+//     </script>
+// </body>
+// </html> -->
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>press any key on keyboard</h2>
+    <script>
+        document.addEventListener("keydown",()=>{
+            console.log("Hi I am key");
+            
+        })
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm">
+        <input type="text" name="username" id="username" placeholder="Enter your username">
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        const k = document.getElementById("myForm")
+        k.addEventListener("submit",function (e) {
+           e.preventDefault();
+           const p = document.getElementById("username").value;
+           console.log(p);
+            
+        })
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm">
+        <input type="text" name="username" id="username" placeholder="Enter your username">
+        <input type="text" name="password" id="password" placeholder="Enter the password">
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        const k = document.getElementById("myForm")
+        k.addEventListener("submit",function(e){
+            e.preventDefault();
+            const l = document.getElementById("username").value;
+            const p = document.getElementById("password").value;
+            console.log(l,p);
+        })
+    </script>
+</body>
+</html>

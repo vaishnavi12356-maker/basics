@@ -1,0 +1,50 @@
+<!--
+
+what is transition?
+movement of the element from obe source to the destination(change in the style) is known as thw transition
+
+what is animation?
+it is the complex process and involve many transitions or the series of the transition
+
+
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        .box{
+            height: 400px;
+            width: 400px;
+            background-color: beige;
+            border: 2px solid black;
+            /* transition-property:all;
+            transition-duration: 4s;
+            /* transition-delay: 1s; */
+            /* transition-timing-function: ease-in;same speed */ 
+            
+            
+            /*short hand notation*/
+            /* transition: all 2s ease-in 2s; */
+            transition: width,height 2s ease-in 2s;
+
+
+        }
+        /* we need to define the state to see the transition on the ui*/
+        /*box element par hover*/
+        .box:hover{
+            width: 1800px;
+            height: 900px;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

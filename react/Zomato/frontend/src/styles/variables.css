@@ -1,0 +1,16 @@
+:root {
+  --font-family: 'Arial', sans-serif;
+  --primary-color: #6200ea;
+  --secondary-color: #03dac6;
+  --background-light: #ffffff;
+  --background-dark: #121212;
+  --text-light: #000000;
+  --text-dark: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-light: var(--background-dark);
+    --text-light: var(--text-dark);
+  }
+}

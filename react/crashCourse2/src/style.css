@@ -1,0 +1,65 @@
+@import "tailwindcss";
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(216, 12, 12);
+}
+
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: rgb(29, 28, 28);
+} */
+
+/* body{
+    background-color: black;
+    color: aliceblue;
+}
+
+h1{
+position: absolute;
+font-size: 70px;
+font-weight: 600;
+top: 50vh;
+left: 50vw;
+transform: translate(-50%,-50%);
+} */
+
+body {
+  margin: 0; /* Important to remove default body margin */
+  background-color: black;
+  color: aliceblue;
+  height: 100vh;
+}
+
+/* h1 {
+  position: absolute;
+  font-size: 70px;
+  font-weight: 600;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0; /* remove default h1 margin */
+/* } *
+
+  position: absolute;
+  font-size: 70px;
+  font-weight: 600;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0; /* remove default h1 margin */
+
+
+  h1 {
+
+  font-size: 70px;
+  font-weight: 600;
+    color: aliceblue;
+  margin: 0; /* remove default h1 margin */
+}

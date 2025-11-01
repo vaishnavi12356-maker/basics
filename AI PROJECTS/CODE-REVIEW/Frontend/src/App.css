@@ -1,0 +1,71 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+html,body,#root{
+  height: 100%;
+  width: 100%;
+}
+
+main{
+  height:100%;
+  width:100%;
+  padding: 1.5rem;
+  display: flex;
+  gap:1rem;
+  background-color: #2c2b2b ;
+}
+
+main .left, main .right{
+  height: 100%;
+  flex-basis: 50%;
+  border-radius: 0.7rem;
+}
+.left .code, .code pre, .code pre code{
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  border-radius: 0.7rem;
+  background-color: #d2c6c6;
+}
+main .left{
+  background-color: #282c34;
+    position: relative;
+}
+main .right {
+  background-color: #444;
+  color: #ffff;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;     /* slightly smaller to fit more */
+  overflow-y: auto;      /* scroll vertically if review is too long */
+  overflow-x: hidden;    /* prevent horizontal overflow */
+  max-width: 100%;       /* keep inside screen */
+  word-wrap: break-word; /* wrap long words */
+  white-space: pre-wrap; /* preserve formatting but wrap lines */
+}
+.right pre {
+  background: #2d2d2d;
+  color: #f8f8f2;
+  padding: 0.8rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;   /* scroll horizontally if code is wide */
+  max-width: 100%;
+  font-size: 0.9rem;
+}
+
+
+main .left .review{
+  position:absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: rgb(124, 124, 128);
+  color:#000000 ;
+  padding: 0.5rem 2rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 0.7rem;
+}

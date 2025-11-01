@@ -1,0 +1,80 @@
+<!-- static,reletive
+bt default static == no change in top bottom up down no change
+how element is positioned is decided using position property  -->
+<!--relative positiong the it is about the current window and the old position of that element remain intacted gap is maintained -->
+<!--abosulte positioning for overlapping-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        border: 2px solid black;
+      }
+      img {
+        margin: 10px;
+      }
+      .image2{
+        /* position: relative;
+        top: 100px; */
+        /* position: absolute; */
+        top: 30px;
+      }
+      .container{
+        position: relative;
+        height: 8000px;
+        background-color: beige;
+      }
+      .image3{
+        position: sticky; /* sticky in its parent element/container*/
+        top: 100px;
+      }
+      .image4{
+        position: fixed; /*in its entier webpage fixed position*/
+      }
+.box{
+    background-color: blue;
+    height: 5000px;
+}
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="../../james-mckinven-tpuAo8gVs58-unsplash.jpg"
+        alt="p1"
+        width="200px"
+        height="200px"
+        class="image1"
+      />
+      <img
+        src="../../pexels-anna-nekrashevich-8532616.jpg"
+        alt="p2"
+        width="200px"
+        height="200px"
+        class="image2"
+      />
+      <img
+        src="../../vaishnavi photo jpg.jpeg"
+        alt="p3"
+        width="200px"
+        height="200px"
+        class="image3"
+      />
+      <img
+        src="../../james-mckinven-tpuAo8gVs58-unsplash.jpg"
+        alt="p4"
+        width="200px"
+        height="200px"
+        class="image4"
+      />
+      <!-- img is inline element -->
+    </div>
+    <div class="box">
+
+    </div>
+  </body>
+</html>

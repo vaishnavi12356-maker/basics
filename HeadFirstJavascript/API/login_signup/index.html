@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and Signup Page</title>
+</head>
+<body>
+    <h2>Sign-Up</h2>
+    <form id="signup_form">
+    <input type="text"id="signup_username" placeholder="Enter User Name: ">    
+    <input type="password"id="signup_password" placeholder="Enter Password: ">   
+    <input type="checkbox" id="signup_toggle">Show Password
+    <button id="signup_button">Signup</button>
+     </form>
+    <h2>Login</h2>
+    <form id="login_form"> 
+    <input type="text"id="login_username" placeholder="Enter User Name: ">    
+    <input type="password"id="login_password" placeholder="Enter Password: ">  
+    <input type="checkbox" id="login_toggle">Show Password
+
+      <button id="login_button">Login</button>
+       </form>
+       <div id="message"></div>
+       <script>
+         document.getElementById("signup_toggle").addEventListener("change",function(){
+            const passwordField = document.getElementById("signup_password");
+            if(this.checked){
+                passwordField.type="text";
+            }
+            else{
+                passwordField.type="password";
+            }
+         })
+             document.getElementById("login_toggle").addEventListener("change",function(){
+                const passwordField = document.getElementById("login_password");
+                passwordField.type = this.checked ? "text" : "password";
+            });
+        const signup = document.getElementById("signup_form")
+        signup.addEventListener("submit",function(e){
+            e.preventDefault();
+            const username = document.getElementById("signup_username").value;
+            const password = document.getElementById("signup_password").value;
+          
+            if(!username || !password){
+                  alert("Enter the details");
+                  return;
+            }
+            localStorage.setItem("savedUsername",username);
+            localStorage.setItem("savedPassword",password);
+            document.getElementById("message").innerText="✅Signup successful !"
+            signup.reset();
+        });
+
+        const login = document.getElementById("login_form");
+        login.addEventListener("submit",function(e){
+            e.preventDefault();
+            const username = document.getElementById("login_username").value;
+            const password = document.getElementById("login_password").value;
+           
+            const localUsername = localStorage.getItem("savedUsername");
+            const localpassword = localStorage.getItem("savedPassword");
+            if(username==localUsername && password==localpassword){
+                document.getElementById("message").innerText="✅ Login successful !"
+            }else{
+                document.getElementById("message").innerText = "❌ Invalid username or password!"
+            }
+            login.reset();
+        })
+       </script>
+</body>
+</html>

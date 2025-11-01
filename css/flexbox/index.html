@@ -1,0 +1,88 @@
+<!--the arrangement of the diffenrt element/arrangements on the webpage is known as the layout
+flexbox and the graphics are the important for the layout
+parent container == flex container (there are many items called flex items)
+main axis  horizontal
+cross axis vertical
+
+
+flex wrap
+fiiting text according to the 
+
+
+justify access
+flex direction
+row = main = horizontal
+column = main = vertical
+
+alignment items
+cross access 
+
+flex items
+flex shrink
+
+align self
+
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        background-color: beige;
+        border: 5px solid black;
+        margin: 2px;
+        padding: 2px;
+        display: flex;
+        /*bydefault flex direction is row set hoti hai*/
+        flex-direction: row;
+        /* flex-wrap: wrap; */
+        /*jabtak space available hai maintain the size if not then move to next line or squeeze*/
+        height: 1200px;
+        justify-content: start;
+        /* align-items: center; */
+        align-items: start;
+        align-content: start; /*multiple line of content shift at starting*/
+      }
+      .box {
+        height: 200px; /*remove for align-items: stretch;*/
+        width: 200px;
+        border: 2px solid brown;
+        margin: 2px;
+        padding: 2px;
+      }
+      #box1 {
+        background-color: aqua;
+        order: 500;
+        flex-shrink: 4;
+        flex-grow: 1;
+      }
+      #box2 {
+        background-color: blue;
+        flex-grow: 1;
+        align-self: center;
+      }
+      #box3 {
+        background-color: orange;
+        flex-grow: 1;
+      }
+      #box4 {
+        background-color: brown;
+        flex-grow: 1;
+        flex-basis: 400px;
+        order: -1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box" id="box1"></div>
+      <div class="box" id="box2"></div>
+      <div class="box" id="box3"></div>
+      <div class="box" id="box4"></div>
+    </div>
+  </body>
+</html>

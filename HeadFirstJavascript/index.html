@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>iRock-the virtual pet rock</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <script>
+        function greet() {
+          alert('Hello I am Rock Pet.')
+        }
+        function touchRock(){
+            // var username = prompt("What is your name?","Enter your name: ");
+            // if (username) {
+            //     alert("Its nice to meet you" + username + "." );
+            //     document.getElementById("rockImg").src = "rock_happy.png";
+            // }
+            document.getElementById("rockImg").src = "rock_happy.png";
+        }
+        // setTimeout("document.getElementById('rockImg').src = 'rock.png'",10000);
+        function resizeRock() {
+          document.getElementById("rockImg").style.height = (document.body.clientHeight-1000)*0.90;
+        }
+    </script>
+   
+  
+  </head>
+  <body onload="resizeRock(),greet()" onresize="resizeRock()">
+    <div style="margin-top:100px;text-align:center"></div>
+    <img id="rockImg" src="rock.png" alt="rockimg" style="cursor: pointer;" onclick="touchRock()">
+
+  </body>
+</html>

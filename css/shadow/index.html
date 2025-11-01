@@ -1,0 +1,70 @@
+<!--shadow
+1.text
+2.box
+
++ -right side shadow
+- = left ==''==
+blur radius ==how much big and how much far and clolour is going faded
+spread radius == incresing the shodow without blur
+inset = shadow in the box
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        :root{
+            --primary-color:pink;
+            --custom-width:330px;  /*any one can use this*/
+        }
+        .container{
+            background-color: beige;
+            height: 650px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .box{
+            --primary-color:pink;
+            --custom-width:330px;
+            background-color: aqua;
+            width: var(--custom-width);
+            height: 330px;
+            border: 1px solid brown;
+            margin: 5px;
+            padding: 5px;
+            /* box-shadow: -10px -15px brown; */
+            /* box-shadow: 10px 15px 5px blue ; */
+            /* box-shadow: 10px 15px 5px 20px rgba(0, 25, 60, 0.5); */
+            /* box-shadow: inset 10px 15px brown; shadow inside the element */
+            /* box-shadow: 10px 15px var(--primary-color), 15px 10px rgb(44, 34, 159);  */
+        }
+        #head1{
+            /* text-shadow: 12px 13px 1px red; */
+            /* text-shadow: yellow 12px 13px 1px; */
+            /* text-shadow: white 12px 13px; */
+            text-shadow: 12px 13px 1px red,12px 13px 2px blue,12px 13px 9px gray ;
+
+        }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <img src="rock_happy.png" alt=""height="100px" />
+        <h2 id="head1">WELCOME DEAR</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto,
+          deserunt optio? Aut cumque totam asperiores laudantium non vero
+         titiy oovvip joru
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
